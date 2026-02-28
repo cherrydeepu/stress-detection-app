@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MindGuard AI - Stress Analytics Platform</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- TOP NAVIGATION BAR -->
+<div class="top-bar">
+    <div class="brand">
+        <img src="/static/logo.png" class="logo">
+        <h2>MindGuard AI</h2>
+    </div>
+
+    <div class="nav-right">
+        <a href="/login" class="nav-btn">Admin Login</a>
+        <button onclick="toggleDarkMode()" class="dark-toggle">🌙</button>
+    </div>
+</div>
+
+<!-- MAIN CONTAINER -->
+<div class="container">
+    <div class="card">
+
+        <h1>AI-Based Stress Risk Assessment</h1>
+        <p class="subtitle">
+            Intelligent Mental Wellness Monitoring System
+        </p>
+
+        <form id="stressForm" action="/predict" method="POST">
+
+            <div class="input-group">
+                <input type="number" name="sleep" placeholder="Sleep Hours" required>
+                <input type="number" name="study" placeholder="Work/Study Hours" required>
+                <input type="number" name="screen" placeholder="Screen Time (Hours)" required>
+                <input type="number" name="anxiety" placeholder="Anxiety Level (1-5)" required>
+                <input type="number" name="mood" placeholder="Mood Rating (1-5)" required>
+                <input type="number" name="workload" placeholder="Workload Level (0-2)" required>
+            </div>
+
+            <button type="submit">Analyze Stress</button>
+
+        </form>
+
+        <!-- Loading Spinner -->
+        <div class="spinner" id="loadingSpinner"></div>
+
+    </div>
+</div>
+
+<script>
+document.getElementById("stressForm").addEventListener("submit", function(){
+    document.getElementById("loadingSpinner").style.display = "block";
+});
+
+function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+}
+</script>
+
+</body>
+</html>

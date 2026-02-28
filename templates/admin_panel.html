@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h2>Admin Dashboard</h2>
+
+<h3>Registered Users</h3>
+<ul>
+{% for user in users %}
+<li>{{ user.username }}</li>
+{% endfor %}
+</ul>
+
+<h3>Stress Records</h3>
+<ul>
+{% for s in stress %}
+<li>{{ s.username }} - {{ s.level }}</li>
+{% endfor %}
+</ul>
+
+<h3>Help Messages</h3>
+<ul>
+{% for m in messages %}
+<li>{{ m.username }}: {{ m.message }}</li>
+{% endfor %}
+</ul>
+
+<a href="/logout">Logout</a>
+</body>
+</html>

@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    color: white;
+    text-align: center;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.navbar a {
+    color: white;
+    margin-left: 20px;
+}
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    margin: 100px auto;
+    width: 350px;
+    border-radius: 10px;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+button {
+    padding: 10px 20px;
+    background: orange;
+    border: none;
+}

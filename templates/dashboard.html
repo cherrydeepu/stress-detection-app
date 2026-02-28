@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="card">
+<h2>Welcome {{ username }}</h2>
+
+<form method="POST">
+<input type="number" name="sleep" placeholder="Sleep Hours" required>
+<input type="number" name="work" placeholder="Work Hours" required>
+<input type="number" name="screen" placeholder="Screen Time" required>
+<input type="number" name="anxiety" placeholder="Anxiety (1-5)" required>
+<input type="number" name="mood" placeholder="Mood (1-5)" required>
+<button type="submit">Analyze</button>
+</form>
+
+{% if stress_level %}
+<h3>Stress Level: {{ stress_level }}</h3>
+{% endif %}
+
+<a href="/help">Help</a> |
+<a href="/logout">Logout</a>
+</div>
+</body>
+</html>
